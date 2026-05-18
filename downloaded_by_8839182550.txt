@@ -1,0 +1,9 @@
+--- SECURITY WATERMARK ---
+User ID: 8839182550
+Username: @N/A
+Product ID: 2112826031
+Product Name: Telegram OSINT BOT
+Download Timestamp: 2026-05-18 23:34:21 UTC
+---------------------------
+This source code is licensed to the specific user mentioned above.
+Any illegal distribution will be traced back to this ID.
